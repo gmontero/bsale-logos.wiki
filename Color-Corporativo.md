@@ -1,7 +1,8 @@
 
-Los colores son exclusivos  según su plataforma de uso. **`Para Imprenta`** sólo se deben emplear archivos diseñados para eso que comprender colores cmyk y pantone, para imprenta sólo liberaron archivos en vector en formatos **`pdf`** y **`ai (illustrator)`**.
+Los colores son exclusivos  según su plataforma de uso. 
+- **`Para Imprenta`** sólo se deben emplear archivos diseñados para eso que comprender colores cmyk y pantone, para imprenta sólo liberaron archivos en vector en formatos **`pdf`** y **`ai (illustrator)`**.
 
-**`Para Web`** los colores están expresados en rgb y equivalente en hex, los archivos para esta plataforma son **`svg`** para vector y **`png`** para imagen. 
+- **`Para Web`** los colores están expresados en rgb y equivalente en hex, los archivos para esta plataforma son **`svg`** para vector y **`png`** para imagen. 
 
 | Uso | Formato | Valores |
 | :--- | :--- | :--- |
