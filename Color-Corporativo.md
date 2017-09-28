@@ -7,9 +7,9 @@ Los colores son exclusivos  según su plataforma de uso.
 | Uso | Formato | Valores |
 | :--- | :--- | :--- |
 | | | |
-| Web | HEX | ![#ff6815](https://placehold.it/15/f03c15/000000?text=+) `#ff6815` |
-|    | RGB | ![#ff6815](https://placehold.it/15/f03c15/000000?text=+) `255, 104, 21` |
-| Impresos | CMYK | ![#ff6815](https://placehold.it/15/f03c15/000000?text=+) `0, 61, 97, 0` |
-|    | Pantone | ![#ff6815](https://placehold.it/15/f03c15/000000?text=+) `1585 C` |
+| Web | HEX | ![#ff6815](https://placehold.it/15/ff6815/000000?text=+) `#ff6815` |
+|    | RGB | ![#ff6815](https://placehold.it/15/ff6815/000000?text=+) `255, 104, 21` |
+| Impresos | CMYK | ![#ff6815](https://placehold.it/15/ff6815/000000?text=+) `0, 61, 97, 0` |
+|    | Pantone | ![#ff6815](https://placehold.it/15/ff6815/000000?text=+) `1585 C` |
 
 🛑 **Importante** si usas un archivo web y lo transformas a cmyk el color se deformará, lo mismo ocurrirá si transformas una archivo para web en un archivo para imprenta. _**USA ÚNICAMENTE LOS ARCHIVOS SUMINISTRADOS POR ESTE GIT**_ y guíate por la tabla de color. 
